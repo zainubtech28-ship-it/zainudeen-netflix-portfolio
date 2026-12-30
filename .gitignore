@@ -1,0 +1,13 @@
+node_modules
+dist
+.DS_Store
+Thumbs.db
+*.local
+*.log
+*.tsbuildinfo
+.vite
+/.claude
+.env
+.env.*
+!.env.example
+*.zip
