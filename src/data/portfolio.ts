@@ -189,38 +189,31 @@ export type Achievement = {
 export const achievements: Achievement[] = [
   {
     id: 'skating-district-gold',
-    title: 'District Gold',
-    org: 'Skating',
-    detail: 'District Gold Medal in Skating.',
-    laurel: 'Gold Medal',
-  },
-  {
-    id: 'skating-state-silver',
-    title: 'State Silver',
-    org: 'Skating',
-    detail: 'State Silver Medal in Skating.',
-    laurel: 'Silver Medal',
+    title: 'SKATING',
+    org: 'Sports',
+    detail: 'District-Level Gold Medal.',
+    laurel: 'District Gold',
   },
   {
     id: 'badminton-zonal',
-    title: 'Zonal Winner',
-    org: 'Badminton',
-    detail: 'Zonal Badminton Tournament Winner.',
-    laurel: 'Tournament Winner',
+    title: 'BADMINTON',
+    org: 'Sports',
+    detail: 'Zonal-Level Winner.',
+    laurel: 'Zonal Winner',
   },
   {
     id: 'typewriting-junior',
-    title: 'First Class w/ Distinction',
-    org: 'Junior Typewriting',
-    detail: 'Junior Typewriting – First Class with Distinction.',
+    title: 'JUNIOR TYPEWRITING',
+    org: 'Typewriting',
+    detail: 'First Class with Distinction.',
     laurel: 'Distinction',
   },
   {
     id: 'typewriting-senior',
-    title: 'Second Class',
-    org: 'Senior Typewriting',
-    detail: 'Senior Typewriting – Second Class.',
-    laurel: 'Certified',
+    title: 'SENIOR TYPEWRITING',
+    org: 'Typewriting',
+    detail: 'Second Class.',
+    laurel: 'Second Class',
   },
 ];
 
@@ -387,7 +380,7 @@ export const seasons: Season[] = [
       {
         code: 'S02 E02',
         title: 'Sports & Distinctions',
-        description: 'District Gold & State Silver in Skating, Zonal Badminton Winner, and Typewriting certifications.',
+        description: 'District-Level Gold Medal in Skating, Zonal-Level Winner in Badminton, Junior Typewriting (First Class with Distinction) and Senior Typewriting (Second Class).',
         tags: ['Skating', 'Badminton', 'Typewriting'],
         runtime: 'Achievements',
         palette: crimson,
@@ -474,12 +467,12 @@ export const topPicks: TopPick[] = [
   { label: 'Featured platform', title: 'Ponmayil Jewellery', detail: 'Digital jewellery & saving schemes', palette: amber },
   { label: 'Automation app', title: 'Birthday System', detail: 'Real-time email birthday wishes', palette: crimson },
   { label: 'Ongoing build', title: 'Anantha Stores', detail: 'Inventory, sales & billing management', palette: ocean },
-  { label: 'Athletic gold', title: 'District Gold', detail: 'Medal in Skating', palette: amber },
-  { label: 'State honour', title: 'State Silver', detail: 'Medal in Skating', palette: violet },
-  { label: 'Court victory', title: 'Zonal Winner', detail: 'Badminton Tournament', palette: jade },
+  { label: 'Skating', title: 'District Gold', detail: 'District-Level Gold Medal', palette: amber },
+  { label: 'Typewriting', title: 'Senior Grade', detail: 'Second Class', palette: violet },
+  { label: 'Badminton', title: 'Zonal Winner', detail: 'Zonal-Level Winner', palette: jade },
   { label: 'AI credential', title: 'Microsoft Skills', detail: 'Create an AI Agent • Research Agents', palette: ocean },
   { label: 'Internship', title: 'Ibachus Tech', detail: '1-month MERN Stack internship', palette: crimson },
-  { label: 'Typewriting', title: 'First Class', detail: 'Junior Typewriting w/ Distinction', palette: jade },
+  { label: 'Typewriting', title: 'Junior Grade', detail: 'First Class with Distinction', palette: jade },
   { label: 'Core degree', title: 'B.Tech IT', detail: 'Ramco Institute of Technology • 2024–2028', palette: violet },
 ];
 
@@ -516,7 +509,7 @@ export const introSlides: IntroSlide[] = [
   {
     kicker: 'Achievements',
     title: 'Top Moments',
-    lines: ['District Gold & State Silver — Skating', 'Zonal Badminton Tournament Winner', 'Junior Typewriting — First Class with Distinction'],
+    lines: ['Skating — District-Level Gold Medal', 'Badminton — Zonal-Level Winner', 'Junior Typewriting — First Class with Distinction', 'Senior Typewriting — Second Class'],
   },
   {
     kicker: 'Certified',
